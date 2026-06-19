@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Machine de pressing">
+  <rect width="128" height="128" rx="24" fill="#EAF4FB"/>
+  <rect x="24" y="34" width="80" height="56" rx="16" fill="#1E3A5F"/>
+  <rect x="36" y="46" width="56" height="32" rx="10" fill="#00B4D8"/>
+  <circle cx="48" cy="80" r="6" fill="#fff"/>
+  <circle cx="80" cy="80" r="6" fill="#fff"/>
+  <path d="M64 22v12M38 50l8 8M90 50l-8 8" stroke="#E9C46A" stroke-width="6" stroke-linecap="round"/>
+</svg>
